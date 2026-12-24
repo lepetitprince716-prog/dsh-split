@@ -50,7 +50,7 @@ const REQUIRED: readonly IconName[] = [
 ];
 
 describe("Icon", () => {
-	test("the set is exactly the DESIGN list", () => {
+	test("the set is exactly the required list", () => {
 		expect([...ICON_NAMES]).toEqual([...REQUIRED]);
 	});
 

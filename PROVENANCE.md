@@ -1,7 +1,5 @@
 # Provenance
 
-This package was first developed inside a larger plugin workspace and exported here on its own.
-
 Two files of this package adapt MIT code from
 rainfd/dsh-split-pane (https://github.com/rainfd/dsh-split-pane, version 0.1.0, commit `6b4f9ca`,
 2026-10-09, Copyright (c) 2026 dsh-split-pane contributors; license text in `NOTICE`). Layout and
@@ -26,4 +24,6 @@ YEYEYEYESHIFU/dsh-split-screen 1.6.0 (https://github.com/YEYEYEYESHIFU/dsh-split
 | src/client/drag.ts | YEYEYEYESHIFU `lib/client.js` | rewritten | own MIME stamped in a capture-phase `dragstart` on sidebar Session rows; the drag store, the New session button source and the host reorder neutralization are new |
 | src/layout/fit.ts | VS Code editor grid (behaviour only) | rewritten | dividers move just far enough for every card's minimum size; fit score and side choice are new |
 
-`packages/rail-ui` is the UI kit from the same workspace; it has no third-party source.
+Parts of the UI kit in `packages/rail-ui` are adapted from ThinkRail
+(https://github.com/JetBrains/thinkrail, baseline commit `3bee4f1`, Apache-2.0, Copyright 2026
+JetBrains s.r.o.). The files were rewritten as a standalone kit.

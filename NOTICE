@@ -34,3 +34,9 @@ behaviour was rewritten.
 Drag and drop rewrites ideas read in lehhair/dsh-split-panes (BSD-3-Clause),
 YEYEYEYESHIFU/dsh-split-screen (MIT) and yuloop/dsh-web-split (MIT). No code
 from them is included. See PROVENANCE.md for the file-by-file record.
+
+Parts of the UI kit in packages/rail-ui are adapted from ThinkRail
+(https://github.com/JetBrains/thinkrail), baseline commit 3bee4f1, Copyright
+2026 JetBrains s.r.o., licensed under the Apache License, Version 2.0
+(http://www.apache.org/licenses/LICENSE-2.0). The files were rewritten as a
+standalone kit.
